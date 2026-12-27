@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tuo-xie&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=个人经历丰富，无法简介&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tuo-xie&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=🚂+铁路专业学生+%7C+Railway+Student;🛠️+RailTerms-MCP+作者;🌱+开源新手，正在成长)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=🛠️+RailTerms-MCP+作者;🌱+开源新手，正在成长)](https://git.io/typing-svg)
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=Tuo-xie&color=blueviolet&style=flat-square&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/Tuo-xie?style=flat-square&color=blue&label=Followers)](https://github.com/Tuo-xie)
@@ -12,10 +12,8 @@
 
 ## 👋 关于我
 
-- 🎓 黑龙江交通职业技术学院 · 高速铁路综合维修技术专业
 - 🚂 正在做 [RailTerms-MCP](https://github.com/Tuo-xie/RailTerms-MCP-Preview)：给 AI 用的中国铁路术语查询工具
 - 🌱 2026 年 12 月开始参与开源，已给 Kubernetes、Vue、Fiber 等项目提过 PR
-- 💬 个人经历丰富，无法简介
 
 ## 🛠️ 技术栈
 
