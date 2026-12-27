@@ -2,6 +2,8 @@
 
 <img src="assets/neofetch-light.svg" width="100%" alt="Tuo-xie neofetch card"/>
 
+<a href="https://github.com/Tuo-xie"><img src="assets/btn-github.svg" alt="GitHub"/></a> <a href="mailto:wus7136@gmail.com"><img src="assets/btn-email.svg" alt="Email"/></a> <a href="https://www.douyin.com/user/bushi0510_"><img src="assets/btn-douyin.svg" alt="Douyin"/></a>
+
 <img src="assets/heatmap-light.svg" width="100%" alt="Tuo-xie contribution heatmap"/>
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=Tuo-xie&color=blueviolet&style=flat-square&label=Profile+Views)
