@@ -2,6 +2,8 @@
 
 <img src="assets/neofetch-light.svg" width="100%" alt="Tuo-xie neofetch card"/>
 
+<img src="assets/heatmap-light.svg" width="100%" alt="Tuo-xie contribution heatmap"/>
+
 ![Visitor Count](https://komarev.com/ghpvc/?username=Tuo-xie&color=blueviolet&style=flat-square&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/Tuo-xie?style=flat-square&color=blue&label=Followers)](https://github.com/Tuo-xie)
 [![GitHub stars](https://img.shields.io/github/stars/Tuo-xie?style=flat-square&color=yellow&label=Stars)](https://github.com/Tuo-xie)
